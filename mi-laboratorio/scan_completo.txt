@@ -1,0 +1,11 @@
+# Nmap 7.99 scan initiated Sat Nov 28 12:02:31 2026 as: /usr/lib/nmap/nmap -p- -sS -T4 -oN scan_completo.txt 192.168.56.101
+Nmap scan report for 192.168.56.101
+Host is up (0.0016s latency).
+Not shown: 65532 closed tcp ports (reset)
+PORT   STATE SERVICE
+21/tcp open  ftp
+22/tcp open  ssh
+80/tcp open  http
+MAC Address: 08:00:27:3B:5E:9E (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Sat Nov 28 12:02:49 2026 -- 1 IP address (1 host up) scanned in 17.77 seconds
