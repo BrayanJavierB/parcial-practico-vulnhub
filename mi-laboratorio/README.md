@@ -23,7 +23,7 @@ Repositorio de evidencias del **parcial práctico** de la asignatura *Ética del
 
 ## 📄 Informe técnico
 
-El informe técnico completo (resumen ejecutivo, alcance, metodología, hallazgos con severidad CVSS, evidencias, mitigaciones y conclusiones) está disponible en este mismo repositorio: **`Informe_Técnico_PenetraciónBásica1.docx`**.
+El informe técnico completo (resumen ejecutivo, alcance, metodología, hallazgos con severidad CVSS, evidencias, mitigaciones y conclusiones) está disponible en este mismo repositorio: [Informe_Técnico_PenetraciónBásica1.docx](Informe_Técnico_PenetraciónBásica1.docx).
 
 ## 🎥 Video
 
