@@ -27,7 +27,7 @@ El informe técnico completo (resumen ejecutivo, alcance, metodología, hallazgo
 
 ## 🎥 Video
 
-Enlace al video de sustentación/ejecución: `[ PEGAR AQUÍ EL ENLACE AL VIDEO ]`
+Enlace al video de sustentación/ejecución: https://drive.google.com/file/d/1vUDwEfM9GOumhp8Hq7_4IWpFaQqWHMpH/view?usp=sharing 
 
 ## ⚖️ Alcance y ética
 
